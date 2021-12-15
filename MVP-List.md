@@ -30,3 +30,8 @@ selling rentals or homes.
 * Clickable points will render a list of properties for the rendered point
 
 ## 7. Production README (0.5 days)
+
+## Bonus Features
+* Recommendations page based off activities and favorited properties
+* Similar functionality for sales and buildings
+* Selling property page
