@@ -13,7 +13,7 @@ selling rentals or homes.
 
 ## 3. Property Page (2 days)
 * List all properties as clickable thumbnail links with some information such as title, neighborhood, price, beds, and baths
-* Property page will have description, amenities, photos, and location in the map will be displayed
+* Property page will have description, amenities, photos, and extra information about the neighborhood.
 * Can request a tour with a real estate agent
 
 ## 4. Map View of Property (3 days)
