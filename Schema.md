@@ -25,7 +25,7 @@ has_many `tracked_searches`
 |----------------------------|-----------|---------------------------|
 | `id`                       | integer   | not null, primary key     |
 | `address`                  | string    | not null, indexed, unique |
-| `location`                 | string    | not null                  |
+| `neighborhood`             | string    | not null                  |
 | `category`                 | string    | not null                  |
 | `price`                    | integer   | not null                  |
 | `bedrooms`                 | integer   | not null                  |
@@ -66,7 +66,7 @@ has_many `favorites`
 |----------------------------|-----------|--------------------------------|
 | `id`                       | integer   | not null, primary key          |
 | `user_id`                  | integer   | not null, indexed, foreign_key |
-| `location`                 | string    | not null                       |
+| `neighborhood`             | string    | not null                       |
 | `category`                 | string    | not null                       |
 | `min_price`                | integer   | not null                       |
 | `max_price`                | integer   | not null                       |
