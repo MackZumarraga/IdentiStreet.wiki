@@ -14,6 +14,11 @@
 * `GET /api/users:id` - returns an individual (current) user 
 * `POST /api/users` - signs up `user`  
 
+#### `session`
+
+* `POST /api/session` - logs in a `user` - returns home page with the user tab
+* `DELETE /api/session` - logs out a 'user' - returns home page without the user tab
+
 #### `listings`
 
 * `GET /api/listings` - returns relevant listings (filtered by `data`/`params`  
