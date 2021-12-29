@@ -1,28 +1,37 @@
 # Backend (API) Routes
 
-### `users`
 
+
+### HTML
+* `GET /` `StaticPagesController#root`
+
+
+
+### API Endpoints
+
+#### `users`
+
+* `GET /api/users:id` - returns an individual (current) user 
 * `POST /api/users` - signs up `user`  
 
-### `listings`
+#### `listings`
 
-`GET /api/listings` - returns relevant listings (filtered by `data`/`params`  
-`GET /api/listings/:id` - returns a particular listing with full information  
+* `GET /api/listings` - returns relevant listings (filtered by `data`/`params`  
+* `GET /api/listings/:id` - returns a particular listing with full information  
+* `POST /api/listings` - creates a new listing, returns that listing's information  
+* `PATCH /api/listings/:id` - edits a particular listing, returns that listing's new information  
+* `DELETE /api/listings/:id` - deletes a listing, returns that listing's new information   
 
-### `searches`
+#### `searches`
 
-`GET /api/searches` - returns relevant `searches `  
-`POST /api/searches` - adds a search event  
+* `GET /api/searches` - returns all `searches`  
+* `GET /api/searches/:id` - returns relevant `search`  
+* `POST /api/searches` - adds a search event  
+* `PATCH/api/searches/:id` - updates a `search`  
+* `DELETE/api/searches/:id` - deletes a `search`  
 
-### `favorited_listings`
-
-`GET /api/:user_id/favorited_listings` - returns a list of `favorited_listings` for the current user  
-`POST/ api/favorited_listings` - favorite a listing  
-`DELETE /api/favorited_listings` - unfavorite a listing  
-
-### `tracked_searches`
+#### `favorited_listings`
  
-`GET /api/:user_id/tracked_searches` - returns a list of `tracked_searches` for the current user  
-`POST/ api/tracked_searches` - track a search  
-`PATCH/ api/tracked_searches/:id` - update a `tracked_search`  
-`DELETE /api/tracked_searches/:id` - delete a `tracked_search`  
+* `POST/ api/favorited_listings` - favorite a listing  
+* `DELETE /api/favorited_listings` - unfavorite a listing  
+
