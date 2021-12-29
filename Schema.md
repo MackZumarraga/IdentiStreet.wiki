@@ -52,7 +52,7 @@ has_many `tracked_searches`
 | `garage_parking`           | boolean   | not null                  |
 | `pets_allowed`             | boolean   | not null                  |
 | `swimming_pool`            | boolean   | not null                  |
-| `leasing_launch_date`      | date      | not null                  |
+| `leasing_launch_date`      | string    | not null                  |
 | `listing_agent`            | string    | not null                  |
 | `created_at`               | datetime  | not null                  |
 | `updated_at`               | datetime  | not null                  |
