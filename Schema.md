@@ -75,7 +75,7 @@ has_many `favorites`
 | `broker_fee`               | boolean   | not null                       |
 | `square_feet`              | integer   | not null                       |
 | `open_house`               | string    | not null                       |
-| `move_in_date`             | datetime  | not null                       |
+| `move_in_date`             | date      | not null                       |
 | `outdoor_space`            | boolean   | not null                       |
 | `dishwasher`               | boolean   | not null                       |
 | `washer_dryer_in_unit`     | boolean   | not null                       |
