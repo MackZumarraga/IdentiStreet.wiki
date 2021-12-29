@@ -6,96 +6,104 @@
                 id: 1,
                 name: "Jack Street",
                 email: "jackstreet@gmail.com"
-                phone_number: "5555555555"
+                phoneNumber: "5555555555"
             },
             2: {
                 id: 2,
                 name: "Jill Street",
                 email: "jillstreet@gmail.com"
-                phone_number: "5555555555"
+                phoneNumber: "4444444444"
             }
         },
         listings: {
             1: {
                 id: 1,
                 address: "555 ABC Street, New York NY 55555",
-                location: "Manhattan",
+                neighborhood: "Upper West Side",
                 category: "rental",
                 price: 2400,
                 bedrooms: 2,
                 baths: 1,
                 description: "This laid-back brownstone comes with a polished interior. Located in the heart of west village.",
-                square_feet: 360,
-                dollars_per_sq_ft: 133,
-                park_view: true,
+                squareFeet: 360,
+                dollarsPerSqFt: 133,
+                brokerFee: true,
+                outdoorSpace: true,
+                dishwasher: true,
+                washerDryerInUnit: true,
+                washerDryerInBuilding: true,
+                guarantoorsAccepted: true,
+                furnished: true,
+                fireplace: true,
+                centralAir: true,
+                cityView: true,
+                parkView: true,
+                skylineView: true,
+                elevator: true,
+                doorman: true,
                 gym: true,
-            },
-            2: {
-                id: 2,
-                address: "444 ZYX Street, New York NY 44444",
-                location: "Brooklyn",
-                category: "rental",
-                price: 1500,
-                bedrooms: 1,
-                baths: 1,
-                description: "Fully furnished and located in East Williamsburg!",
-                square_feet: 200,
-                dollars_per_sq_ft: 68,
-                pets_allowed: true,
-                furnished: true
+                garageParking: true,
+                petsAllowed: true,
+                swimmingPool: true,
+                leasingLaunchDate: '10/25/2021',
+                listingAgent: 'Sparta Associates'
             }
         },
         searches: {
             1: {
                 id: 1,
-                user_id: 1,
-                location: "Manhattan",
+                userId: 1,
+                neighborhood: "Upper West Side",
                 category: "rental",
-                min_price: 2000,
-                max_price: 3000,
+                minPrice: 2000,
+                maxPrice: 3000,
                 bedrooms: 2,
                 baths: 1,
-                park_view: true,
-                gym: true
-            },
-            2: {
-                id: 2,
-                user_id: 2,
-                location: "Brooklyn",
-                category: "rental",
-                min_price: 1000,
-                max_price: 2000,
-                bedrooms: 1,
-                baths: 1,
-                pets_allowed: true,
-                furnished: true
+                brokerFee: true,
+                squareFeet: 360,
+                outdoorSpace: true,
+                dishwasher: true,
+                washerDryerInUnit: true,
+                washerDryerInBuilding: true,
+                guarantoorsAccepted: true,
+                furnished: true,
+                fireplace: true,
+                centralAir: true,
+                cityView: true,
+                parkView: true,
+                skylineView: true,
+                elevator: true,
+                doorman: true,
+                gym: true,
+                garageParking: true,
+                petsAllowed: true,
+                swimmingPool: true,
+                leasingLaunchDate: '10/25/2021',
+                listingAgent: 'Sparta Associates'
             }
         },
         favorited_listings: {
             1: {
                 id: 1,
-                user_id: 1,
-                listing_id: 2
+                userId: 1,
+                listingId: 2
             },
             2: {
                 id: 2,
-                user_id: 2,
-                listing_id: 1
+                userId: 2,
+                listingId: 1
             }
         },
-        tracked_searches: {
-            1: {
-                id: 1,
-                user_id: 1,
-                search_id: 2
-            },
-            2: {
-                id: 2,
-                user_id: 2,
-                search_id: 1
-            }
+        ui: {
+            loading: false,
+            modal: "login/signup"
         },
         session: {
             currentUserId: 1;
+        },
+        errors: {
+            login: ["Incorrect username or password"],
+            signup: ["Cannot be have an empty username or must have at least 6 characters for password"],
+            searchBar: ["Unknown entity"] //i.e. for searching listings via zipcode or address
         }
 }
