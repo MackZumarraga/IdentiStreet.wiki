@@ -94,6 +94,9 @@ has_many `favorites`
 | `garage_parking`           | boolean   | not null                       |
 | `pets_allowed`             | boolean   | not null                       |
 | `swimming_pool`            | boolean   | not null                       |
+| `saved_search`             | boolean   | not null                       |
+| `created_at`               | datetime  | not null                       |
+| `updated_at`               | datetime  | not null                       |
 
 index on `user_id`  
 `user_id` references `users`  
@@ -116,21 +119,3 @@ index on `[:user_id, :listing_id], unique: true`
 `listing_id` references `listings`  
 belongs_to `user`  
 belongs_to `listing`  
-
-## `tracked_searches`
-
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `user_id`    | integer   | not null, indexed, foreign key |
-| `search_id`  | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-
-index on `user_id`  
-index on `search_id`  
-index on `[:user_id, :search_id], unique: true`  
-`user_id` references `users`  
-`search_id` references `listings`  
-belongs_to `user`  
-belongs_to `search`  
