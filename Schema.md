@@ -71,7 +71,7 @@ has_many `favorites`
 | `min_price`                | integer   | not null                       |
 | `max_price`                | integer   | not null                       |
 | `bedrooms`                 | integer   | not null                       |
-| `bathrooms`                | integer   | not null                       |
+| `baths`                | integer   | not null                       |
 | `broker_fee`               | boolean   | not null                       |
 | `square_feet`              | integer   | not null                       |
 | `open_house`               | string    | not null                       |
