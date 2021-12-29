@@ -9,9 +9,9 @@
 
 ### If not logged in:
 
-- `/login&register`
-     - `Login&RegisterHeader`
-     - `Login&RegisterForm`
+- `/loginRegister`
+     - `LoginRegisterHeader`
+     - `LoginRegisterForm`
 ********
 
 ### Either:
@@ -22,8 +22,7 @@
      - `FilterBox`
        - `AdvancedOptionsFilter`
      - `TrendingApartments`
-     - `Blogs`
-- `/category/location`
+- `/search`
      - `ListingsIndex`
        - `ListingsIndexItem`
          - `FavoriteListingButton`
