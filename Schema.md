@@ -6,7 +6,7 @@
 |-------------------|-----------|-------------------------------------|
 | `id`              | integer   | not null, primary key               |
 | `email`           | string    | not null, indexed, unique           |
-| `name`            | string    | not null, indexed, unique           |
+| `name`            | string    | not null                            |
 | `phone_number`    | string    | not null, indexed, unique, limit 11 |
 | `password_digest` | string    | not null                            |
 | `session_token`   | string    | not null, indexed, unique           |
@@ -14,7 +14,6 @@
 | `updated_at`      | datetime  | not null                            |
 
 index on `email, unique: true`  
-index on `name`  
 index on` session_token, unique: true`  
 has_many `favorited_listings`  
 has_many `tracked_searches`  
