@@ -24,8 +24,12 @@ has_many `tracked_searches`
 |----------------------------|-----------|---------------------------|
 | `id`                       | integer   | not null, primary key     |
 | `address`                  | string    | not null, indexed, unique |
+| `area`                     | string    | not null                  |
 | `neighborhood`             | string    | not null                  |
+| `latitude`                 | float     | not null                  |
+| `longitude`                | float     | not null                  |
 | `category`                 | string    | not null                  |
+| `image_url`                | string    | not null                  |
 | `price`                    | integer   | not null                  |
 | `bedrooms`                 | integer   | not null                  |
 | `baths`                    | integer   | not null                  |
